@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "mobtotemcounter",
+  "version": "${version}",
+  "name": "Mob Totem Counter",
+  "description": "Counts mob kills, item boxes, emeralds and ingredients while a Wynncraft Mob Totem is nearby.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.mobtotem.MobTotemCounterClient"]
+  },
+  "mixins": ["mobtotemcounter.mixins.json"],
+  "accessWidener": "mobtotemcounter.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
